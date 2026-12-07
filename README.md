@@ -36,6 +36,7 @@ study dataset.
   and ISG correlations, plus interaction-related uncertainty estimates.
 - `scripts/06_VIPER_TF_Activity_Analysis.R` — DoRothEA/VIPER analysis.
 - `scripts/07_STAT1_STAT3_Western_Blot.R` — western blot data visualisation.
+- `scripts/08_IL6_ELISA_Analysis.R` — IL-6 ELISA data visualisation.
 
 ## Local folder layout expected by `config.example.R`
 
@@ -104,4 +105,3 @@ contains the full package check list.
   After confirming the environment in R, use `renv::init()` followed by
   `renv::snapshot()` to create a genuine lockfile. Do not use an invented or
   placeholder lockfile.
-
